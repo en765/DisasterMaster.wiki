@@ -13,6 +13,6 @@ Naziv projekta : DisasterMaster
 
 Tim: <TG07.2>
 
-Ime tima : Tim2
+Ime tima : Disaster Master
 
 Nastavnik: Vlado Sruk
