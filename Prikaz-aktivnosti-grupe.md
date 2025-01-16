@@ -63,12 +63,12 @@
 |Arhitektura i dizajn sustava|Elena Nesek-2 |
 |Baza podataka u dokumentaciji|Elena Nesek-1 |
 |Dijagram razreda|Elena Nesek-3 |
-|Dijagram stanja| |
-|Dijagram aktivnosti| |
-|Dijagram komponenti| |
-|Korištene tehnologije i alati| |
-|Ispitivanje programskog rješenja| |
-|Dijagram razmještaja| |
+|Dijagram stanja|Elena Nesek-3|
+|Dijagram aktivnosti|Elena Nesek-3 |
+|Dijagram komponenti|Elena Nesek-4 |
+|Korištene tehnologije i alati|Elena Nesek-0.5|
+|Ispitivanje programskog rješenja|Elena Nesek-7|
+|Dijagram razmještaja|Elena Nesek-2|
 |Upute za puštanje u pogon| |
 |Dnevnik sastajanja|Elena Nesek-1 |
 |Zaključak i budući rad| |
