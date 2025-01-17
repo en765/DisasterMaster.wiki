@@ -46,6 +46,38 @@
 >* dogovor za implementaciju logina uz autentifikaciju
 >* razradivanje arhitekture sustava
 
+7. Sastanak
+- Datum: 09.12.2024.
+- Prisustvovali: Elena Nesek, Leonarda Hunski, Arjana Ivkovic, Nikola Marinovic, Zeljko Capan, Luka Bobic
+- Teme satanka:
+>* pregled i analiza prve prijave projektnog zadatka
+>* dogovor oko zadataka za finalnu prijavu
+
+8. Sastanak
+- Datum: 16.12.2024.
+- Prisustvovali: Elena Nesek, Leonarda Hunski, Arjana Ivkovic, Nikola Marinovic, Zeljko Capan, Luka Bobic
+- Teme satanka:
+>* razrada o funkcionalnosti logina
+>* detaljan dogovor oko izgleda korisnickog sucelja
+
+9. Sastanak
+- Datum: 07.01.2025.
+- Prisustvovali: Arjana Ivkovic, Nikola Marinovic, Zeljko Capan, Luka Bobic
+- Teme satanka:
+>* podjela zadataka
+
+10. Sastanak
+- Datum: 13.01.2025.
+- Prisustvovali: Elena Nesek, Leonarda Hunski, Arjana Ivkovic, Nikola Marinovic, Zeljko Capan, Luka Bobic
+- Teme satanka:
+>* pregled alfa verzije aplikacije
+>* dogovor oko testiranja sustava
+
+11. Sastanak
+- Datum: 20.1.2025.
+- Prisustvovali: Elena Nesek, Leonarda Hunski, Arjana Ivkovic, Nikola Marinovic, Zeljko Capan, Luka Bobic
+- Teme satanka:
+
 #
 
 # Plan rada
