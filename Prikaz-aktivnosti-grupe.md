@@ -73,10 +73,6 @@
 >* pregled alfa verzije aplikacije
 >* dogovor oko testiranja sustava
 
-11. Sastanak
-- Datum: 20.1.2025.
-- Prisustvovali: Elena Nesek, Leonarda Hunski, Arjana Ivkovic, Nikola Marinovic, Zeljko Capan, Luka Bobic
-- Teme satanka:
 
 #
 
@@ -101,9 +97,9 @@
 |Korištene tehnologije i alati|Elena Nesek-0.5|
 |Ispitivanje programskog rješenja|Elena Nesek-7|
 |Dijagram razmještaja|Elena Nesek-2|
-|Upute za puštanje u pogon| |
+|Upute za puštanje u pogon|Željko Capan-0.5|
 |Dnevnik sastajanja|Elena Nesek-1 |
-|Zaključak i budući rad| |
+|Zaključak i budući rad|Elena Nesek-0.25|
 |Popis literature|Elena Nesek-0.5 |
 |Osnovna struktura frontend projekta|Leonarda Hunski-1, Petra Boras-1|
 |Početni izgled korisničkog sučelja uz Canvu|Leonarda Hunski-2, Petra Boras-2 |
@@ -130,9 +126,3 @@
 |deployment|Željko Capan - 8|
 |upravljanje projektom na Githubu, kontroliranje branchova i merge branchova|Željko Capan - 4|
 
->* Disclaimer: Nazalost pri merganju i deployanju stranice doslo je do greske i navigacijski izbornik se ne prikazuje na verziji stranice putem rendera. Ako pokrenete aplikaciju lokalno vidjet cete da se prikazuje, a takoder je vidljivu u samom kodu (dm-fe/components/menu.jsx i menu.css)
-
-# Dijagram pregleda promjena
-
-## Kjučni izazovi i rješenja
-Ovdje cemo navesti probleme s kojima smo se suocili tijekom izrade projekta te kako smo ih rjesili
