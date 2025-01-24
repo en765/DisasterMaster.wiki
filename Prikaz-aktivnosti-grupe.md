@@ -117,7 +117,7 @@
 |Gumb za dodavanje vremenskih nepogoda, koji prikazom otkriva opcije različitih vrsta nepogoda|Leonarda Hunski-2|
 |Funkcionalnost klika na svaku opciju što otvara form|Leonarda Hunski-1 |
 |Dizajn form-a osim interaktivne karte|Leonarda Hunski-3 |
-|Dizajn dodavanja reporta(kako izgleda na mapi te popis u prikazu)|Leonarda Hunski-2|
+|Dizajn dodavanja reporta(kako izgleda na mapi te popis u prikazu)|Leonarda Hunski-3|
 |Responzivnost|Leonarda Hunski-5|
 |Interaktivna karta na početnoj stranici|Petra Boras-3 |
 |izrada baze podataka|Nikola Marinovic-2, Luka Bobic-2, Arjana Ivkovic-2, Željko Capan - 2|
